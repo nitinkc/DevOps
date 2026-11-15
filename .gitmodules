@@ -26,3 +26,9 @@
 [submodule "k8s-frontend"]
 	path = k8s-frontend
 	url = https://github.com/nitinkc/k8s-frontend.git
+[submodule "Networks-Terraform-Basics"]
+	path = Networks-Terraform-Basics
+	url = https://github.com/nitinkc/Networks-Terraform-Basics.git
+[submodule "flux-learning"]
+	path = flux-learning
+	url = https://github.com/nitinkc/flux-learning.git
